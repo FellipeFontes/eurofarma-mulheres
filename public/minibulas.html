@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f9edc9" />
+    <title>Minibulas | Estações da Mulher</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/minibulas.js" defer></script>
+  </head>
+  <body>
+    <main class="minibulas-screen" aria-label="Referências e minibulas">
+      <div class="minibulas-canvas">
+        <img
+          class="minibulas-canvas__artwork"
+          src="assets/img/bg-minibulas-v5.png"
+          alt="Referências bibliográficas, marcas com bulas disponíveis e informações médicas da Eurofarma"
+        />
+        <a class="minibulas-canvas__home-link" href="index.html" aria-label="Voltar para a página inicial">Voltar para a página inicial</a>
+        <button class="minibula-hotspot minibula-hotspot--feminis" type="button" data-label="Feminis" data-pdf="assets/pdf/flyer-feminis.pdf" aria-label="Abrir bula de Feminis"></button>
+        <button class="minibula-hotspot minibula-hotspot--dexfer" type="button" data-label="Dexfer" data-pdf="assets/pdf/bula-dexfer.pdf" aria-label="Abrir bula de Dexfer"></button>
+        <button class="minibula-hotspot minibula-hotspot--ferrara" type="button" data-label="Ferrara" data-pdf="assets/pdf/bula-ferrara.pdf" aria-label="Abrir bula de Ferrara"></button>
+        <button class="minibula-hotspot minibula-hotspot--bup" type="button" data-label="BUP XL" data-pdf="assets/pdf/bula-bup-xl.pdf" aria-label="Abrir bula de BUP XL"></button>
+        <button class="minibula-hotspot minibula-hotspot--afetus" type="button" data-label="Afetus" data-pdf="assets/pdf/bula-afetus.pdf" aria-label="Abrir bula de Afetus"></button>
+        <button class="minibula-hotspot minibula-hotspot--esc" type="button" data-label="ESC ODT" data-pdf="assets/pdf/bula-esc-odt.pdf" aria-label="Abrir bula de ESC ODT"></button>
+        <button class="minibula-hotspot minibula-hotspot--glif" type="button" data-label="GLIF" data-pdf="assets/pdf/bula-glif.pdf" aria-label="Abrir bula de GLIF"></button>
+        <button class="minibula-hotspot minibula-hotspot--suganon" type="button" data-label="Suganon" data-pdf="assets/pdf/bula-suganon-evogliptina-1.pdf" aria-label="Abrir bula de Suganon"></button>
+        <button class="minibula-hotspot minibula-hotspot--tamisa" type="button" data-label="Tâmisa" data-pdf="assets/pdf/bula-tamisa.pdf" aria-label="Abrir bula de Tâmisa"></button>
+        <button class="minibula-hotspot minibula-hotspot--altad" type="button" data-label="Alta D Cal" data-pdf="assets/pdf/flyer-alta-d-cal.pdf" aria-label="Abrir bula de Alta D Cal"></button>
+        <button class="minibula-hotspot minibula-hotspot--sonic" type="button" data-label="Sonic" data-pdf="assets/pdf/bula-sonic.pdf" aria-label="Abrir bula de Sonic"></button>
+        <button class="minibula-hotspot minibula-hotspot--dozi" type="button" data-label="Dozi" data-pdf="assets/pdf/bula-dozi.pdf" aria-label="Abrir bula de Dozi"></button>
+        <button class="minibula-hotspot minibula-hotspot--stima" type="button" data-label="Stima" data-pdf="assets/pdf/bula-stima.pdf" aria-label="Abrir bula de Stima"></button>
+        <button class="minibula-hotspot minibula-hotspot--lind" type="button" data-label="Lind" data-pdf="assets/pdf/bula-lind.pdf" aria-label="Abrir bula de Lind"></button>
+        <button class="minibula-hotspot minibula-hotspot--nuance" type="button" data-label="Nuance" data-pdf="assets/pdf/bula-nuance.pdf" aria-label="Abrir bula de Nuance"></button>
+      </div>
+    </main>
+
+    <dialog class="leaflet-modal" aria-labelledby="leaflet-modal-title">
+      <div class="leaflet-modal__surface">
+        <header class="leaflet-modal__header">
+          <div>
+            <span class="leaflet-modal__eyebrow">BULA DO PRODUTO</span>
+            <h1 id="leaflet-modal-title">Produto</h1>
+          </div>
+          <div class="leaflet-modal__actions">
+            <a class="leaflet-modal__external" href="#" target="_blank" rel="noopener">Abrir em nova aba</a>
+            <button class="leaflet-modal__close" type="button" aria-label="Fechar bula">×</button>
+          </div>
+        </header>
+        <div class="leaflet-modal__viewer">
+          <iframe title="Visualizador da bula" loading="eager"></iframe>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
