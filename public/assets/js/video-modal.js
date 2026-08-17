@@ -123,9 +123,24 @@ function showVideoChoices(modal, videos) {
   choices.className = 'video-modal__choices';
   videos.forEach((videoItem) => {
     const choice = document.createElement('button');
+    const thumbnail = document.createElement('video');
+    const label = document.createElement('span');
+    const playIcon = document.createElement('span');
+
     choice.className = 'video-modal__choice';
     choice.type = 'button';
-    choice.textContent = videoItem.title;
+    thumbnail.className = 'video-modal__thumbnail';
+    thumbnail.src = videoItem.source;
+    thumbnail.muted = true;
+    thumbnail.playsInline = true;
+    thumbnail.preload = 'auto';
+    thumbnail.setAttribute('aria-hidden', 'true');
+    label.className = 'video-modal__choice-title';
+    label.textContent = videoItem.title;
+    playIcon.className = 'video-modal__choice-play';
+    playIcon.setAttribute('aria-hidden', 'true');
+    playIcon.textContent = '▶';
+    choice.append(thumbnail, playIcon, label);
     choice.addEventListener('click', () => showVideo(modal, videoItem));
     choices.append(choice);
   });
