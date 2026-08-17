@@ -133,7 +133,7 @@ function showVideoChoices(modal, videos) {
     thumbnail.src = videoItem.source;
     thumbnail.muted = true;
     thumbnail.playsInline = true;
-    thumbnail.preload = 'auto';
+    thumbnail.preload = 'metadata';
     thumbnail.setAttribute('aria-hidden', 'true');
     label.className = 'video-modal__choice-title';
     label.textContent = videoItem.title;
