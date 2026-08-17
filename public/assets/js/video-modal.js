@@ -125,7 +125,26 @@ function showVideoChoices(modal, videos) {
     const choice = document.createElement('button');
     choice.className = 'video-modal__choice';
     choice.type = 'button';
-    choice.textContent = videoItem.title;
+    choice.setAttribute('aria-label', `Assistir: ${videoItem.title}`);
+
+    const preview = document.createElement('video');
+    preview.className = 'video-modal__thumbnail';
+    preview.src = videoItem.source;
+    preview.muted = true;
+    preview.playsInline = true;
+    preview.preload = 'metadata';
+    preview.setAttribute('aria-hidden', 'true');
+    preview.setAttribute('tabindex', '-1');
+
+    const playIcon = document.createElement('span');
+    playIcon.className = 'video-modal__play-icon';
+    playIcon.setAttribute('aria-hidden', 'true');
+
+    const label = document.createElement('span');
+    label.className = 'video-modal__choice-title';
+    label.textContent = videoItem.title;
+
+    choice.append(preview, playIcon, label);
     choice.addEventListener('click', () => showVideo(modal, videoItem));
     choices.append(choice);
   });
